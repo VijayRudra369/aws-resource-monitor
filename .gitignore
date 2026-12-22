@@ -1,0 +1,33 @@
+# AWS credentials and configuration
+config/*.env
+.aws/
+*.pem
+*.key
+
+# Account-specific IAM policy snapshot
+config/active-iam-policy.json
+
+# Generated monitoring data
+output/
+reports/
+logs/
+
+# Backup files
+*.bak
+*.backup
+*.tmp
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Environment files
+.env
+.env.*
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
